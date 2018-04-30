@@ -8,5 +8,12 @@ Cette stratégie se résume en un graphique simple, et la particularité de cett
 
 ![Strategie](https://evp5bw.db.files.1drv.com/y4mixbdrs6xFasjcAPf9sZxvVAmYb53fuqpZO0MKyVwn7eaB1meR33uA2c236dvnbDzhq1dGdWopTGEHGYRiEoMMEwaZWXPwIICeNpne-hgt_xFVi7ZfW-qcVOiDc1pumEUVN62a3jWXbzkSFqo4jzkNFPWyxO4A--ySOfP2-zbF4Epav0NXr3wirSJHYhw-XPlc6aGYIZiNq4pbauil_FpuQ?width=1920&height=1080&cropmode=none)
 
+**Petite Explication**
+
+* Niveau A,  à très court terme, un standard commun doit être mis en place (Ordinateurs, Réseaux, imprimantes, sécurité informatique, stockage de données). 
+* Niveau B, réduire les couts liés aux activités de l’organisation via les technologies tout en améliorant l’expérience du staff 
+* Niveau C, à long terme, apporter de l’innovation technologique dans les programmes, trouver des opportunités et impacter les bénéficiaires avec des solutions informatiques innovantes. 
+
+
 
 
