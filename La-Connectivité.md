@@ -21,3 +21,23 @@ Pour un débit de combien, cette solution répondrait-elle aux besoins?
 ![parameter](https://evrl2q.db.files.1drv.com/y4mtvBR5qft36Gn7dzug6cmk8wB1rerxFMF1T3zShkvjMNSV22r4lIzOLoW0inncjoqbAvW6OKHom0WMJzd4KjsGVaF9KqRSBOQlbspqoqDcI3OHMAIMC8Pw0RscNMqCj61TW1OsDAMMnOEZFcZAOOYF58517Zk6yGpz48G4Pb-mBKlMCGxh2WKTO38OEclyGAmNrbSvZgV022E0Bpuz2gLyw?width=774&height=105&cropmode=none)
 
 Le schéma ci-dessus aide à répondre à la question. Et suivant le coût d'internet dans la localité un débit de 500Mbps/staff assure une grande productivité du staff. Mais au vu du coût très élevée de la connexion internet au Cameroun, le pallier OK en jaune serait tout aussi satisfait pour les collègues.
+
+## Le bureau de Yaounde
+Avec cette option, nous avons trouvé à Yaoundé, une entreprise qui fournit la fibre optique et près de 2Mbit/2Mbit (upload/download) avec un prix concurrentisel, Créolink Communications.
+Le choix de créolink Communications s’est fondé sur les critères suivants :
+* Sa couverture géographique. Il couvrait parfaitement notre zone
+* Son support et assistance technique
+* Sa technologie de fibre optique 
+* Sa stabilité de réseau en comparaison aux autres fournisseurs locaux tel que MTN, Orange, Nexttel
+* * Et son prix 300 000 fcfa de redevance mensuel  pour un 2Mbits/2Mbits de bande passante.
+
+Le service de créolink fourni la fibre optique en mode FTTB(Fiber to the building), ce qui signifie que Creolink Communication installe la fibre optique au pied de la porte de l'organisation et c'est à l'organisation d'assurer son installation dans tous ses bureaux avec un câble coaxial.  ce qui es en fait une installation hybride (Fibre Optique / Cable Coaxial).
+
+## Le réseau Hybride : Cisco Meraki + Fibre Optique
+Cisco Meraki est un ensemble d’équipement réseau utilisé pour étendre la connexion, réguler la bande passante, assurer la sécurité des données entrantes et sortantes.  Chaque équipement Cisco Meraki pour une installation dans un bureau comporte:
+1. des points d'accès WIFI
+2. Le Switch
+3.  Le parefeu
+
+## Le bureau de Kousseri
+## Le bureau de Maroua
