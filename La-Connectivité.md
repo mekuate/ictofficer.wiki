@@ -1,0 +1,17 @@
+L'équipe de démarrage (startup team) a commencé à implanter NRC Cameroun avec de simples Modem Nexttel que le département Finance rechargeait après chaque usage à la demande. A Yaoundé, nous avions commencé avec 25 staffs soit environ 15 mini modem à recharge basé sur les data plan. A Maroua, le choix un peu plus judicieux de la startup team pour un routeur/modem wifi 4G de grande portée pouvant connecté plus de 35 utilisateurs au même moment. C’est le même choix dans le bureau de Kousseri.  03 bureaux distincts (Yaoundé, Maroua, Kousseri), avec des difficultés de connectivité et des besoins très élevés.
+### Inconvénients de l’existant 
+* Difficulté d’administrer les cartes de recharge par la finance 
+* Usage non contrôle des data par le staff (téléchargement intensif, mise à jour système et logiciel…) 
+
+### Avantages de l’existant 
+* La technologie 4G c’est rapide  
+* Le cout des data plan reste abordable même pour une moyenne structure comparé au choix d’une connexion internet l’illimité 
+
+### Actions entreprises et palliatives 
+* Bloquer les sites réseaux sociaux et de téléchargement sur chaque modem. 
+* Configurer chaque ordinateur en limitant sa consommation des data via les connexions limitées. 
+
+Bien que ces actions ont permis de sauver quelques Giga octets, elle restait difficile à gérer et en présence de plusieurs utilisateurs, la consommation des data devenait très élevée. Il devenait urgent de mettre en place une solution viable, plus professionnelle et à long terme. 
+
+### La solution à long terme
+
