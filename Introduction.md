@@ -1,6 +1,7 @@
 J’ai rejoins le Conseil Norvégien pour les Réfugiés en Aout 2017 avec beaucoup de motivation car tout était à faire. L’organisation vient juste de s’installer au Cameroun et aucun système n’est encore mis en place. Comme quoi c’est une opportunité de se surpasser, de valoriser ces compétences et révéler les défis.
-La description de poste est très clair mais je ne suis pas ici pour faire part de ma description de poste mais pour partager avec vous mon expérience dans l’ensemble des activités menés jusqu’ici au sein de l’organisation
-Tout est bien pensé par une stratégie informatique
+La description de poste est très clair mais je ne suis pas ici pour faire part de ma description de poste mais pour partager avec vous mon expérience dans l’ensemble des activités menées au sein de l’organisation.
+
+### Tout est bien pensé par une stratégie informatique
 
 Tout est à faire, mais tout (presque tout) à déjà été pensé pour la fonction informatique globale au sein d’un document de stratégie Informatique. Mon rôle d’ordre générale est la mise en œuvre de la stratégie Globale Informatique de la nouvelle structure qui vient de s’installé au Cameroun et qui est présente dans la ville de Yaoundé, Maroua et Kousseri. Bonjour les voyages de terrain :) 
 Cette stratégie se résume en un graphique simple, et la particularité de cette organisation est l’innovation technologique au service des bénéficiaires.
