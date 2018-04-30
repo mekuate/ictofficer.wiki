@@ -34,16 +34,20 @@ Le choix de créolink Communications s’est fondé sur les critères suivants :
 Le service de créolink fourni la fibre optique en mode FTTB(Fiber to the building), ce qui signifie que Creolink Communication installe la fibre optique au pied de la porte de l'organisation et c'est à l'organisation d'assurer son installation dans tous ses bureaux avec un câble coaxial.  ce qui es en fait une installation hybride (Fibre Optique / Cable Coaxial).
 
 ## Le réseau Hybride : Cisco Meraki + Fibre Optique
-Cisco Meraki est un ensemble d’équipement réseau utilisé pour étendre la connexion, réguler la bande passante, assurer la sécurité des données entrantes et sortantes.  Chaque équipement Cisco Meraki pour une installation dans un bureau comporte:
-1. des points d'accès WIFI
-2. Le Switch
+Cisco Meraki est un ensemble d’équipement réseau utilisé pour étendre la connexion, réguler la bande passante, assurer la sécurité des données entrantes et sortantes.  Chaque équipement Cisco Meraki pour une installation dans un bureau comporte: 
+1. des points d'accès WIFI MR18 et MR33
+![](https://evqatg.db.files.1drv.com/y4mno7wclXYlyVQt0o-hYozFEeS1BZsXlsmMVSrax8uNrCblRf6rzNp9-ySFlKD1xLTT0NZZ-ZcVGf_Ib18u2Aotwt2bpbx1b7oLUFTQIOq0ACVf_W0eWEf7r86SyIBUVy9ocEnq5DWw4tNX9Xy7e5NLSpMB7dv5Vr8SITKUkpN496cy3Y_Dxcrd1iVBBpdwPJJFqPT0ECUkHIcHSrd5cbXdg?width=400&height=229&cropmode=none)
+2. Le Switch MX220
+https://evpkzq.db.files.1drv.com/y4mQlYKspawNGdRnE_xyD2V6RwL5oumR1v_8wNj4u4c22oEgLsMeKkYY3kquwLNZUZ3s1Go5E9pdHR3pi8j3Wn-7Zj3jjFl4yJfMt27dRHSqfYn5xPmKSFLJQERqQW7kTwniWdDJKP6fYrutoV0TUAH_e0TQLFlFCttMLVBPFowT50Xh259zDOgA_Y1kOFgR4n7p-IZf6JMnheNrX9z7Q3sXQ?width=968&height=152&cropmode=none
 3.  Le parefeu
+![](https://evqhlq.db.files.1drv.com/y4mThcroCy_R1zvlEkuDUbPP8fk5-vcifI7CP61GkBtaOfrtZfSydBkzlrJHCd-xsMrSkaeI2-jd-CpoxBNXnyLEBAZDJFutBdTfSozPbMHgHq7ov6paqwTmPhU-eh3O1VH3p8Vv6EzGmQ_9SEfwLc2Qjpuz4DoZd06LoPj05g1GWU9v5kR5_HjcwMWrty7pJloPeryWKhULEuRl20cKO5o9g?width=1588&height=694&cropmode=none)
 
 La particularité de Meraki est sa facilité de déploiement et la gestion du réseau via le cloud. Par conséquent la maintenance du réseau se fait de partout et n'importe quand via une simple connexion internet.
 
 L’emplacement des points d’accès dépends fortement de l’architecture du bureaux et son découpage pour assurer une bonne couverture wifi dans chaque bureau. Le schéma suivant que j’ai mis en œuvre m’a permis de m’assurer de cette portabilité.
 
-Architecture Réseau Bureau de Yaoundé
+## Architecture Réseau Bureau de Yaoundé
+![aechitecture](https://evrsia.db.files.1drv.com/y4me13zuCd6sH2jPTwcR2PQmFIkzNzVJae2gtTSZrOj_tXQ-MTciCT_5M5cEbLbOTZrxOSavnfOjKKw8SQeFf1HUdi9ksujQNhRlcDM07evSZ2E0wTweDe_TNA7YwlDt6-U4my8F8Vh1sJ76Qzew4T8A3dFnHMz3cdIBMdfYXZ4TBFRFFPoZhyIvZJ0fXeQdGVoN20Z_px5TEFGI7VpHBd-vg?width=727&height=470&cropmode=none)
 
 ## Le bureau de Kousseri
 ## Le bureau de Maroua
