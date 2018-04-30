@@ -22,7 +22,7 @@ Pour un débit de combien, cette solution répondrait-elle aux besoins?
 
 Le schéma ci-dessus aide à répondre à la question. Et suivant le coût d'internet dans la localité un débit de 500Mbps/staff assure une grande productivité du staff. Mais au vu du coût très élevée de la connexion internet au Cameroun, le pallier OK en jaune serait tout aussi satisfait pour les collègues.
 
-## Le bureau de Yaounde
+# Le bureau de Yaounde
 Avec cette option, nous avons trouvé à Yaoundé, une entreprise qui fournit la fibre optique et près de 2Mbit/2Mbit (upload/download) avec un prix concurrentisel, Créolink Communications.
 Le choix de créolink Communications s’est fondé sur les critères suivants :
 * Sa couverture géographique. Il couvrait parfaitement notre zone
@@ -38,7 +38,7 @@ Cisco Meraki est un ensemble d’équipement réseau utilisé pour étendre la c
 1. des points d'accès WIFI MR18 et MR33
 ![](https://evqatg.db.files.1drv.com/y4mno7wclXYlyVQt0o-hYozFEeS1BZsXlsmMVSrax8uNrCblRf6rzNp9-ySFlKD1xLTT0NZZ-ZcVGf_Ib18u2Aotwt2bpbx1b7oLUFTQIOq0ACVf_W0eWEf7r86SyIBUVy9ocEnq5DWw4tNX9Xy7e5NLSpMB7dv5Vr8SITKUkpN496cy3Y_Dxcrd1iVBBpdwPJJFqPT0ECUkHIcHSrd5cbXdg?width=400&height=229&cropmode=none)
 2. Le Switch MX220
-https://evpkzq.db.files.1drv.com/y4mQlYKspawNGdRnE_xyD2V6RwL5oumR1v_8wNj4u4c22oEgLsMeKkYY3kquwLNZUZ3s1Go5E9pdHR3pi8j3Wn-7Zj3jjFl4yJfMt27dRHSqfYn5xPmKSFLJQERqQW7kTwniWdDJKP6fYrutoV0TUAH_e0TQLFlFCttMLVBPFowT50Xh259zDOgA_Y1kOFgR4n7p-IZf6JMnheNrX9z7Q3sXQ?width=968&height=152&cropmode=none
+![parefeu](https://evpkzq.db.files.1drv.com/y4mQlYKspawNGdRnE_xyD2V6RwL5oumR1v_8wNj4u4c22oEgLsMeKkYY3kquwLNZUZ3s1Go5E9pdHR3pi8j3Wn-7Zj3jjFl4yJfMt27dRHSqfYn5xPmKSFLJQERqQW7kTwniWdDJKP6fYrutoV0TUAH_e0TQLFlFCttMLVBPFowT50Xh259zDOgA_Y1kOFgR4n7p-IZf6JMnheNrX9z7Q3sXQ?width=968&height=152&cropmode=none)
 3.  Le parefeu
 ![](https://evqhlq.db.files.1drv.com/y4mThcroCy_R1zvlEkuDUbPP8fk5-vcifI7CP61GkBtaOfrtZfSydBkzlrJHCd-xsMrSkaeI2-jd-CpoxBNXnyLEBAZDJFutBdTfSozPbMHgHq7ov6paqwTmPhU-eh3O1VH3p8Vv6EzGmQ_9SEfwLc2Qjpuz4DoZd06LoPj05g1GWU9v5kR5_HjcwMWrty7pJloPeryWKhULEuRl20cKO5o9g?width=1588&height=694&cropmode=none)
 
