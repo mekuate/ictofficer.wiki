@@ -15,3 +15,5 @@ Bien que ces actions ont permis de sauver quelques Giga octets, elle restait dif
 
 ### La solution à long terme
 
+![parameter](https://evrl2q.db.files.1drv.com/y4mtvBR5qft36Gn7dzug6cmk8wB1rerxFMF1T3zShkvjMNSV22r4lIzOLoW0inncjoqbAvW6OKHom0WMJzd4KjsGVaF9KqRSBOQlbspqoqDcI3OHMAIMC8Pw0RscNMqCj61TW1OsDAMMnOEZFcZAOOYF58517Zk6yGpz48G4Pb-mBKlMCGxh2WKTO38OEclyGAmNrbSvZgV022E0Bpuz2gLyw?width=774&height=105&cropmode=none)
+
