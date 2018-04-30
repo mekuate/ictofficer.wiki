@@ -35,8 +35,10 @@ Le service de créolink fourni la fibre optique en mode FTTB(Fiber to the buildi
 
 ## Le réseau Hybride : Cisco Meraki + Fibre Optique
 Cisco Meraki est un ensemble d’équipement réseau utilisé pour étendre la connexion, réguler la bande passante, assurer la sécurité des données entrantes et sortantes.  Chaque équipement Cisco Meraki pour une installation dans un bureau comporte: 
+
 1. des points d'accès WIFI MR18 et MR33
 ![](https://evqatg.db.files.1drv.com/y4mno7wclXYlyVQt0o-hYozFEeS1BZsXlsmMVSrax8uNrCblRf6rzNp9-ySFlKD1xLTT0NZZ-ZcVGf_Ib18u2Aotwt2bpbx1b7oLUFTQIOq0ACVf_W0eWEf7r86SyIBUVy9ocEnq5DWw4tNX9Xy7e5NLSpMB7dv5Vr8SITKUkpN496cy3Y_Dxcrd1iVBBpdwPJJFqPT0ECUkHIcHSrd5cbXdg?width=400&height=229&cropmode=none)
+
 2. Le Switch MX220
 ![parefeu](https://evpkzq.db.files.1drv.com/y4mQlYKspawNGdRnE_xyD2V6RwL5oumR1v_8wNj4u4c22oEgLsMeKkYY3kquwLNZUZ3s1Go5E9pdHR3pi8j3Wn-7Zj3jjFl4yJfMt27dRHSqfYn5xPmKSFLJQERqQW7kTwniWdDJKP6fYrutoV0TUAH_e0TQLFlFCttMLVBPFowT50Xh259zDOgA_Y1kOFgR4n7p-IZf6JMnheNrX9z7Q3sXQ?width=968&height=152&cropmode=none)
 3.  Le parefeu
