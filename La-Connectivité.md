@@ -39,5 +39,11 @@ Cisco Meraki est un ensemble d’équipement réseau utilisé pour étendre la c
 2. Le Switch
 3.  Le parefeu
 
+La particularité de Meraki est sa facilité de déploiement et la gestion du réseau via le cloud. Par conséquent la maintenance du réseau se fait de partout et n'importe quand via une simple connexion internet.
+
+L’emplacement des points d’accès dépends fortement de l’architecture du bureaux et son découpage pour assurer une bonne couverture wifi dans chaque bureau. Le schéma suivant que j’ai mis en œuvre m’a permis de m’assurer de cette portabilité.
+
+Architecture Réseau Bureau de Yaoundé
+
 ## Le bureau de Kousseri
 ## Le bureau de Maroua
